@@ -1,0 +1,1 @@
+Bem-vindos ao meu primeiro Portfólio. Ele foi feito dia 30/08/25, mas postado apenas dia 06/09/25. O objetivo é testar minhas habilidades como desenvolvedor. Estarei aberto a críticas e sugestões de melhoria.
